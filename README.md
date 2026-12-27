@@ -61,3 +61,4 @@ Python · OpenCV (YuNet, SFace) · TensorFlow Lite · SSD MobileNet · NumPy · 
 
 ## Author
 Abhishek Reddy Mudiyala · [Portfolio](https://abhishekmudiyala.github.io/abhishek.rm.github.io/) · [LinkedIn](https://www.linkedin.com/in/abhishek-reddy-mudiyala)
+
